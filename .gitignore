@@ -1,0 +1,55 @@
+# =========================
+# Frontend - React / Vite
+# =========================
+
+frontend/node_modules/
+frontend/dist/
+
+# Environment files
+frontend/.env
+frontend/.env.local
+frontend/.env.development
+frontend/.env.production
+
+
+# =========================
+# Backend - Spring Boot
+# =========================
+
+backend/target/
+
+# Environment / secrets
+backend/.env
+
+
+# =========================
+# Java / Maven
+# =========================
+
+*.class
+*.log
+
+
+# =========================
+# IDE
+# =========================
+
+.vscode/
+.idea/
+*.iml
+
+
+# =========================
+# Operating System
+# =========================
+
+.DS_Store
+Thumbs.db
+
+
+# =========================
+# General
+# =========================
+
+.env
+*.env
